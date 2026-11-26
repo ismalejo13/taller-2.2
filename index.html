@@ -9,6 +9,36 @@
 </head>
 <body>
     <div class="layout">
+        <header class="header">
+            <div class="header__top">
+                <i class="fa-solid fa-language header__logo" aria-hidden="true"></i>
+                <span class="header__title">Traductor</span>
+            </div>
+
+            <form class="header__search" action="#" method="get">
+                <div class="search__control">
+                    <input
+                        type="search"
+                        class="search__input"
+                        placeholder="Introduce una palabra"
+                        aria-label="Introduce una palabra"
+                    >
+                    <button type="submit" class="search__btn" aria-label="Buscar palabra">
+                        <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+                    </button>
+                </div>
+
+                <div class="search__select-wrapper">
+                    <select class="search__select" aria-label="Seleccionar idioma">
+                        <option value="es" selected>Español</option>
+                        <option value="en">Inglés</option>
+                        <option value="fr">Francés</option>
+                        <option value="de">Alemán</option>
+                    </select>
+                    <i class="fa-solid fa-chevron-down search__chevron" aria-hidden="true"></i>
+                </div>
+            </form>
+        </header>
     </div>
 </body>
 </html>
